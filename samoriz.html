@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<title>Саморіз — експерт з якісного кріплення</title>
+<meta name="claude:search" content="Сайт будівельного магазину «Саморіз» в червоно-білому стилі вивіски. Є асортимент кріплення та інструменту, доставка й оплата, адреси магазинів, графік роботи й контакти. Схоже на сайт магазину метизів і будматеріалів.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto:wght@400;500;700&display=swap&subset=cyrillic">
+<style>
+:root{
+  --red:#c8302f; --red-dark:#a02321; --white:#fff;
+  --bg:#f5f2ef; --surface:#fff; --text:#1c1a1a; --muted:#6b6560; --line:#e2dcd6;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171515;--surface:#232020;--text:#f2eeea;--muted:#a79f98;--line:#383330;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171515;--surface:#232020;--text:#f2eeea;--muted:#a79f98;--line:#383330;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Roboto,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--red);z-index:10}
+h1,h2,h3,.logo{font-family:"Russo One",Impact,"Arial Black",sans-serif;font-weight:400;letter-spacing:.02em;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid #ffd23f;outline-offset:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+
+/* шапка */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;background:var(--red);color:var(--white)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+header .logo{font-size:22px;text-decoration:none;display:flex;align-items:center}
+nav{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;font-weight:500;font-size:15px;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover{border-color:var(--white)}
+.screw{display:inline-block;height:1.05em;width:.42em;margin:0 .02em;vertical-align:-.12em;fill:currentColor}
+
+/* hero */
+.hero{background:var(--red);color:var(--white);padding:56px 0 64px;
+  background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 2px,transparent 2px 9px)}
+.hero .big{font-size:clamp(46px,14vw,120px);line-height:1;display:flex;align-items:center;font-family:"Russo One",Impact,sans-serif;text-transform:uppercase}
+.hero .big .screw{height:1.08em;width:.44em}
+.hero p.tag{font:700 clamp(14px,3.6vw,24px)/1.2 "Russo One",Impact,sans-serif;text-transform:uppercase;letter-spacing:.06em;margin:14px 0 0}
+.hero p.lead{max-width:52ch;margin:22px 0 0;font-size:18px;opacity:.95}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:13px 22px;font:400 16px "Russo One",sans-serif;text-decoration:none;
+  clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn.w{background:var(--white);color:var(--red-dark)}
+.btn.o{background:rgba(255,255,255,.18);color:var(--white)}
+.btn:hover{filter:brightness(.93)}
+
+/* секції */
+section{padding:52px 0}
+section>.wrap>h2{font-size:clamp(26px,6vw,38px);text-transform:uppercase;margin-bottom:8px}
+section>.wrap>h2::after{content:"";display:block;width:64px;height:6px;background:var(--red);margin-top:10px}
+.sub{color:var(--muted);margin:14px 0 26px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--red);padding:18px 18px 16px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.card .ico{font-size:26px;line-height:1;margin-bottom:10px}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.alt .card{background:var(--bg)}
+.shop h3{font-size:20px}
+.shop address{font-style:normal;margin:4px 0 10px}
+.shop .row{display:flex;justify-content:space-between;gap:10px;font-size:15px;padding:3px 0;border-top:1px dashed var(--line)}
+.badge{display:inline-block;font:700 13px Roboto,sans-serif;padding:3px 10px;margin-bottom:10px;color:#fff}
+.badge.on{background:#2e8b57}.badge.off{background:#777}
+.shop .links{margin-top:12px;display:flex;gap:16px;flex-wrap:wrap}
+.shop .links a{color:var(--red);font-weight:700}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .shop .links a{color:#ff7a78}}
+:root[data-theme="dark"] .shop .links a{color:#ff7a78}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line)}
+td{padding:11px 16px;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:500}
+tr.today{background:var(--red);color:#fff}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{counter-increment:s;background:var(--bg);border:1px solid var(--line);padding:14px 16px 14px 60px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:12px;width:32px;height:32px;background:var(--red);color:#fff;display:grid;place-items:center;font:400 18px "Russo One",sans-serif}
+.two{display:grid;gap:26px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{font:500 14px Roboto,sans-serif;padding:8px 14px;border:2px solid var(--red);background:transparent;color:var(--text);cursor:pointer}
+.chip.on{background:var(--red);color:#fff}
+.brands{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.brand{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--red);padding:14px}
+.brand h3{font-size:18px;margin-bottom:4px}
+.brand p{margin:0;color:var(--muted);font-size:13px}
+footer{background:var(--red-dark);color:#fff;padding:34px 0 40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer a{text-decoration:none;font-weight:500}
+@media (max-width:560px){nav{gap:14px}header .logo{font-size:19px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Саморіз — на початок">САМОР<svg class="screw" viewBox="0 0 20 48" aria-hidden="true"><use href="#screw"/></svg>З</a>
+    <nav aria-label="Розділи">
+      <a href="#catalog">Асортимент</a><a href="#delivery">Доставка</a><a href="#brands">Бренди</a><a href="#shops">Магазини</a><a href="#hours">Графік</a><a href="#contacts">Контакти</a>
+    </nav>
+  </div>
+</header>
+
+<!-- шуруп (замінює літеру «І») -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="screw" viewBox="0 0 20 48">
+    <path d="M1 0h18v5H1z"/>
+    <path d="M4 7H16L19 10 16 12 19 15 16 17 19 20 16 22 19 25 16 27 18 30 14 33 10 48 6 33 2 30 4 27 1 25 4 22 1 20 4 17 1 15 4 12 1 10z"/>
+  </symbol>
+</svg>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div class="big" role="img" aria-label="Саморіз">САМОР<svg class="screw" viewBox="0 0 20 48"><use href="#screw"/></svg>З</div>
+    <p class="tag">Експерт з якісного кріплення</p>
+    <p class="lead" id="heroLead"></p>
+    <div class="btns">
+      <a class="btn w" href="#catalog">Дивитись асортимент</a>
+      <a class="btn o" href="#shops">Знайти магазин</a>
+    </div>
+  </div>
+</div>
+
+<section id="catalog">
+  <div class="wrap">
+    <h2>Асортимент</h2>
+    <p class="sub" id="catalogSub"></p>
+    <div class="grid" id="catalogGrid"></div>
+  </div>
+</section>
+
+<section id="brands" class="alt">
+  <div class="wrap">
+    <h2>Бренди</h2>
+    <p class="sub">Працюємо з перевіреними виробниками. Оберіть позицію — покажемо, у яких брендів вона є.</p>
+    <div class="chips" id="brandFilter" role="group" aria-label="Фільтр за позицією"></div>
+    <div class="brands" id="brandGrid"></div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap">
+    <h2>Доставка й оплата</h2>
+    <p class="sub" id="deliverySub"></p>
+    <div class="two">
+      <div><h3 style="margin-bottom:12px">Способи доставки</h3><div class="grid" id="deliveryGrid" style="grid-template-columns:1fr"></div></div>
+      <div><h3 style="margin-bottom:12px">Як замовити</h3><ol class="steps" id="steps"></ol>
+        <h3 style="margin:22px 0 10px">Оплата</h3><div class="grid" id="payGrid" style="grid-template-columns:1fr"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="shops" class="alt">
+  <div class="wrap">
+    <h2>Наші магазини</h2>
+    <p class="sub">Оберіть найближчий — у кожному є консультант, який підбере кріплення під вашу задачу.</p>
+    <div class="grid" id="shopsGrid" style="grid-template-columns:repeat(auto-fill,minmax(290px,1fr))"></div>
+  </div>
+</section>
+
+<section id="hours">
+  <div class="wrap">
+    <h2>Графік роботи</h2>
+    <p class="sub" id="hoursSub"></p>
+    <div style="max-width:460px"><table id="hoursTable"></table></div>
+  </div>
+</section>
+
+<section id="contacts" class="alt">
+  <div class="wrap">
+    <h2>Контакти</h2>
+    <div class="grid" id="contactGrid" style="margin-top:22px"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo" style="font-size:20px">САМОР<svg class="screw" viewBox="0 0 20 48" aria-hidden="true"><use href="#screw"/></svg>З</div>
+    <div id="footInfo"></div>
+  </div>
+</footer>
+
+<script>
+/* ============================================================
+   РЕДАКТОР ВМІСТУ — змінюйте тексти, адреси й телефони ТІЛЬКИ тут.
+   Решту файлу чіпати не потрібно.
+   ============================================================ */
+var SITE = {
+  intro: "Шурупи, анкери, дюбелі, болти та інструмент для ремонту й будівництва. Підкажемо, що саме підійде для вашого матеріалу й навантаження.",
+
+  /* Асортимент: icon — емодзі, title — назва, text — короткий опис */
+  catalog: {
+    sub: "Все для надійного з’єднання — від дрібного метизу до професійного інструменту.",
+    items: [
+      { icon: "🔩", title: "Саморізи", text: "По металу, дереву, гіпсокартону, покрівельні, універсальні." },
+      { icon: "⚙️", title: "Болти, гайки, шайби", text: "Оцинковані й нержавійні, різні класи міцності." },
+      { icon: "🧱", title: "Анкери й дюбелі", text: "Для бетону, цегли, пінобетону та порожнистих стін." },
+      { icon: "📌", title: "Цвяхи та скоби", text: "Будівельні, оздоблювальні, для степлера." },
+      { icon: "🔗", title: "Ланцюги, троси, кріплення", text: "Такелаж, карабіни, хомути, струбцини." },
+      { icon: "🪛", title: "Ручний інструмент", text: "Викрутки, ключі, молотки, рулетки, рівні." },
+      { icon: "🧰", title: "Біти, свердла, диски", text: "Для металу, бетону й дерева." },
+      { icon: "🧤", title: "Спецодяг і захист", text: "Рукавички, окуляри, респіратори, навушники." },
+      { icon: "🧴", title: "Піна, герметики, клей", text: "Монтажна піна, силікони, рідкі цвяхи." }
+    ]
+  },
+
+  delivery: {
+    sub: "Доставляємо по місту та по Україні. Точну вартість назве менеджер при оформленні.",
+    methods: [
+      { icon: "🚚", title: "Кур’єр по місту", text: "Доставка в день замовлення або наступного дня. Вартість — від 100 грн, безкоштовно від 2000 грн." },
+      { icon: "📦", title: "Нова пошта", text: "Відправляємо по Україні в день замовлення. Вартість за тарифами перевізника." },
+      { icon: "🏪", title: "Самовивіз", text: "Безкоштовно з будь-якого нашого магазину. Замовлення збираємо за 30 хвилин." }
+    ],
+    steps: [
+      "Оберіть товар у магазині або надішліть список у Viber чи Telegram.",
+      "Менеджер підтвердить наявність і суму замовлення.",
+      "Оберіть доставку або самовивіз.",
+      "Отримайте й перевірте замовлення."
+    ],
+    payment: [
+      { icon: "💳", title: "Карткою", text: "Visa, Mastercard, Apple Pay, Google Pay — у магазині та онлайн." },
+      { icon: "💵", title: "Готівкою", text: "При отриманні або у касі магазину." },
+      { icon: "🧾", title: "Безготівковий розрахунок", text: "Для компаній та ФОП — рахунок і документи." }
+    ]
+  },
+
+  /* Бренди: categories — список позицій для фільтра; у кожного бренду cats — які позиції він закриває.
+     Назви в cats мають збігатися з categories. */
+  brands: {
+    categories: ["Біти","Свердла","Саморізи","Болти й гайки","Дюбелі й анкери","Стяжки","Ручний інструмент","Диски й абразиви","Піна й герметики","Захист і спецодяг","Ланцюги й троси"],
+    list: [
+      { name: "Würth",     cats: ["Саморізи","Болти й гайки","Дюбелі й анкери","Біти","Свердла","Піна й герметики","Диски й абразиви"] },
+      { name: "Rapide",    cats: ["Саморізи","Болти й гайки","Дюбелі й анкери"] },
+      { name: "Brolt",     cats: ["Саморізи","Болти й гайки"] },
+      { name: "Yato",      cats: ["Біти","Свердла","Ручний інструмент","Захист і спецодяг"] },
+      { name: "Werk",      cats: ["Ручний інструмент","Диски й абразиви","Біти"] },
+      { name: "Сталь",     cats: ["Ручний інструмент","Ланцюги й троси"] },
+      { name: "Укрпром",   cats: ["Болти й гайки","Саморізи","Ланцюги й троси"] },
+      { name: "Світязь",   cats: ["Стяжки","Дюбелі й анкери"] },
+      { name: "Haisser",   cats: ["Саморізи","Болти й гайки","Дюбелі й анкери","Біти","Свердла"] },
+      { name: "Fischer",   cats: ["Дюбелі й анкери","Піна й герметики"] },
+      { name: "Hercul",    cats: ["Свердла","Біти","Диски й абразиви"] },
+      { name: "Apro",      cats: ["Біти","Свердла","Стяжки","Ручний інструмент","Диски й абразиви"] },
+      { name: "Intertool", cats: ["Ручний інструмент","Захист і спецодяг","Біти","Свердла"] },
+      { name: "Milokee",   cats: ["Ручний інструмент","Біти"] },
+      { name: "Mr.Build",  cats: ["Ручний інструмент","Піна й герметики"] },
+      { name: "Sigma",     cats: ["Ручний інструмент","Біти","Свердла"] },
+      { name: "Advanta",   cats: ["Саморізи","Дюбелі й анкери","Стяжки"] },
+      { name: "Kubis",     cats: ["Стяжки","Дюбелі й анкери"] },
+      { name: "Genuine",   cats: ["Стяжки","Біти"] }
+    ]
+  },
+
+  /* Магазини. mapQuery — що вводити в Google Maps. */
+  shops: [
+    { name: "Саморіз — пр. Миру",
+      address: "проспект Миру, 13Б/1",
+      city: "м. ВАШЕ МІСТО",
+      phone: "+38 (0__) ___-__-__",
+      hours: "weekly",
+      mapQuery: "проспект Миру 13Б/1 Саморіз" },
+    { name: "Саморіз — другий магазин",
+      address: "вул. Назва, 00",
+      city: "м. ВАШЕ МІСТО",
+      phone: "+38 (0__) ___-__-__",
+      hours: "weekly",
+      mapQuery: "вул. Назва 00 Саморіз" }
+  ],
+
+  /* Графік роботи: Нд, Пн, Вт, Ср, Чт, Пт, Сб. open/close — години (0–24), null = вихідний */
+  schedule: [
+    { day: "Неділя",    open: 9,  close: 15 },
+    { day: "Понеділок", open: 8,  close: 18 },
+    { day: "Вівторок",  open: 8,  close: 18 },
+    { day: "Середа",    open: 8,  close: 18 },
+    { day: "Четвер",    open: 8,  close: 18 },
+    { day: "П’ятниця",  open: 8,  close: 18 },
+    { day: "Субота",    open: 9,  close: 16 }
+  ],
+  hoursNote: "У святкові дні графік може відрізнятися — уточнюйте за телефоном.",
+
+  contacts: [
+    { icon: "📞", title: "Телефон", text: "+38 (0__) ___-__-__", href: "tel:+380000000000" },
+    { icon: "💬", title: "Viber / Telegram", text: "+38 (0__) ___-__-__", href: "https://t.me/" },
+    { icon: "✉️", title: "Email", text: "info@samoriz.example", href: "mailto:info@samoriz.example" },
+    { icon: "📷", title: "Instagram", text: "@samoriz", href: "https://instagram.com/" }
+  ],
+  footer: "© 2026 Саморіз. Експерт з якісного кріплення."
+};
+/* ================= кінець редактора ================= */
+
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function $(id){return document.getElementById(id)}
+function cards(list){return list.map(function(c){return '<div class="card"><div class="ico" aria-hidden="true">'+esc(c.icon)+'</div><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p></div>'}).join("")}
+function fmt(d){return d.open==null?"Вихідний":d.open+":00 – "+d.close+":00"}
+
+$("heroLead").textContent = SITE.intro;
+$("catalogSub").textContent = SITE.catalog.sub;
+$("catalogGrid").innerHTML = cards(SITE.catalog.items);
+$("deliverySub").textContent = SITE.delivery.sub;
+$("deliveryGrid").innerHTML = cards(SITE.delivery.methods);
+$("payGrid").innerHTML = cards(SITE.delivery.payment);
+$("steps").innerHTML = SITE.delivery.steps.map(function(s){return "<li>"+esc(s)+"</li>"}).join("");
+$("hoursSub").textContent = SITE.hoursNote;
+
+var now = new Date(), dow = now.getDay(), hr = now.getHours()+now.getMinutes()/60;
+var today = SITE.schedule[dow];
+var isOpen = today && today.open!=null && hr>=today.open && hr<today.close;
+
+$("hoursTable").innerHTML = SITE.schedule.map(function(d,i){
+  return '<tr'+(i===dow?' class="today"':'')+'><td>'+esc(d.day)+'</td><td>'+fmt(d)+'</td></tr>';
+}).join("");
+
+$("shopsGrid").innerHTML = SITE.shops.map(function(s){
+  var q = encodeURIComponent(s.mapQuery||s.address);
+  var rows = SITE.schedule.slice(1).concat(SITE.schedule[0]);
+  var short = [["Пн–Пт", SITE.schedule[1]],["Сб", SITE.schedule[6]],["Нд", SITE.schedule[0]]];
+  return '<article class="card shop"><span class="badge '+(isOpen?'on':'off')+'">'+(isOpen?'Відчинено зараз':'Зачинено')+'</span>'+
+    '<h3>'+esc(s.name)+'</h3><address>'+esc(s.address)+'<br>'+esc(s.city)+'</address>'+
+    short.map(function(r){return '<div class="row"><span>'+r[0]+'</span><span>'+fmt(r[1])+'</span></div>'}).join("")+
+    '<div class="links"><a href="tel:'+esc(s.phone.replace(/[^+\d]/g,""))+'">'+esc(s.phone)+'</a>'+
+    '<a href="https://www.google.com/maps/search/?api=1&query='+q+'" target="_blank" rel="noopener">Прокласти маршрут</a></div></article>';
+}).join("");
+
+$("contactGrid").innerHTML = SITE.contacts.map(function(c){
+  return '<a class="card" href="'+esc(c.href)+'" style="text-decoration:none"><div class="ico" aria-hidden="true">'+esc(c.icon)+'</div><h3>'+esc(c.title)+'</h3><p>'+esc(c.text)+'</p></a>';
+}).join("");
+var activeCat = "";
+function renderBrands(){
+  var B = SITE.brands;
+  $("brandFilter").innerHTML = ['<button class="chip'+(activeCat===""?' on':'')+'" data-c="" aria-pressed="'+(activeCat==="")+'">Усі</button>'].concat(B.categories.map(function(c){
+    return '<button class="chip'+(activeCat===c?' on':'')+'" data-c="'+esc(c)+'" aria-pressed="'+(activeCat===c)+'">'+esc(c)+'</button>';
+  })).join("");
+  var list = B.list.filter(function(b){return !activeCat || b.cats.indexOf(activeCat)>-1});
+  $("brandGrid").innerHTML = list.map(function(b){
+    return '<div class="brand"><h3>'+esc(b.name)+'</h3><p>'+esc(b.cats.join(", "))+'</p></div>';
+  }).join("") || '<p class="sub">Для цієї позиції брендів поки немає.</p>';
+}
+$("brandFilter").addEventListener("click", function(e){
+  var b = e.target.closest("button"); if(!b) return;
+  activeCat = b.getAttribute("data-c"); renderBrands();
+});
+renderBrands();
+$("footInfo").textContent = SITE.footer;
+</script>
+</body>
+</html>
